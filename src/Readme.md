@@ -5,7 +5,7 @@ A mini console-based **People Management System** demonstrating advanced **Objec
 
 ---
 
-## 🧩 Features
+ 🧩 Features
 
 - Abstract base class **Person** with common attributes and methods
 - Subclasses:
