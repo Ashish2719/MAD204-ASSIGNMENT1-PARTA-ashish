@@ -1,9 +1,8 @@
 public class Student extends Person implements Evaluable {
-    private String program;
-    private int year;
-    double gpa;
+    protected String program;
+    protected int year;
+    protected double gpa;
 
-    // Constructor overloading
     public Student(int id, String name, int age, String program, int year, double gpa) {
         super(id, name, age);
         this.program = program;
@@ -11,24 +10,16 @@ public class Student extends Person implements Evaluable {
         this.gpa = gpa;
     }
 
-    public Student(int id, String name, int age) {
-        super(id, name, age);
-        this.program = "Unknown";
-        this.year = 1;
-        this.gpa = 0.0;
-    }
-
     @Override
     public void introduce() {
-        System.out.println("Hi, I'm " + name + ", a student in " + program + ", Year " + year + " with GPA: " + gpa);
+        System.out.println("Hi, I'm " + name + ", a " + year + " year student in " + program + ".");
     }
 
     @Override
     public String evaluatePerformance() {
-        if(gpa >= 3.7) return "A";
-        else if(gpa >= 3.0) return "B";
-        else if(gpa >= 2.0) return "C";
-        else return "D";
+        if (gpa >= 3.5) return "Excellent Student";
+        else if (gpa >= 2.5) return "Good Student";
+        else return "Needs Improvement";
     }
 
     @Override

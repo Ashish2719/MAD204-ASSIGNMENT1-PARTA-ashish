@@ -6,15 +6,14 @@ public class TeachingAssistant extends Student {
         this.assignedCourse = assignedCourse;
     }
 
-    // MUST be public to correctly override abstract method
     @Override
     public void introduce() {
-        System.out.println("Hi, I'm TA " + name + " for " + assignedCourse + " course. GPA: " + super.gpa);
+        System.out.println("Hi, I'm TA " + name + " for the course " + assignedCourse + ".");
     }
 
     @Override
     public String evaluatePerformance() {
-        if(super.gpa >= 3.5) return "Excellent TA";
+        if (gpa >= 3.5) return "Excellent TA";
         else return "Average TA";
     }
 
